@@ -83,7 +83,7 @@ Web and server frameworks/packages</br>
             <a href="https://graphics.unizar.es/"><img height="80" width="80" alt="University of Zaragoza" src="assets/media/unizar.png"/></a>
         </td>
         <td>
-            <strong>Assistant Professor</strong> — Department of Computer Science &amp; Engineering Systems<br/>
+            <strong>Assistant Professor</strong> - Department of Computer Science &amp; Engineering Systems<br/>
             University of Zaragoza<br/>
             <sub>Languages &amp; Technologies: <code>C++</code> <code>CUDA</code></sub>
         </td>
