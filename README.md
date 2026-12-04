@@ -4,7 +4,7 @@
 
 **Assistant Professor @ University of Zaragoza · PhD in Computer Science**
 
-GPGPU · Photorealistic Rendering · Geometric Algorithms · Procedural Generation · Image Processing
+GPGPU - Geometric Algorithms - LiDAR simulation - Procedural Generation - Image Processing - Photorealistic Rendering
 
 [![Email](https://img.shields.io/badge/alfonso.lopezr@unizar.es-email-red?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:alfonso.lopezr@unizar.es)
 [![LinkedIn](https://img.shields.io/badge/Alfonso_López_Ruiz-LinkedIn-green?style=for-the-badge&logo=LinkedIn&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/alfonso-l%C3%B3pez-ruiz-7607331b7/)
